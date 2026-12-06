@@ -185,6 +185,7 @@ export const savePaymentDetails = async (req, mailable = false) => {
                         "sunshine": "SU",
                         "project suraksha": "SK",
                         "agomonir ahobane":"AA",
+                        "winter's smile":"WS",
                         "charity": "GD"
                     };
 
